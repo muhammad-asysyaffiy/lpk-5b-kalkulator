@@ -1,0 +1,7 @@
+target/
+bin/
+obj/
+.vs/
+.vscode/
+.github/
+error.txt
